@@ -1,0 +1,22 @@
+[DistilBERT Final Test Results]
+Loss: 0.0707
+Accuracy: 0.9813
+Precision: 0.9688
+Recall: 0.9339
+F1: 0.9511
+Fnr: 0.0661
+
+[Naive Bayes Results]
+Accuracy:  0.9731
+Precision: 0.9614
+Recall:    0.8979
+F1-Score:  0.9286
+FNR:       0.1021
+Training SVM...
+
+[SVM Results]
+Accuracy:  0.9789
+Precision: 0.9714
+Recall:    0.9189
+F1-Score:  0.9444
+FNR:       0.0811

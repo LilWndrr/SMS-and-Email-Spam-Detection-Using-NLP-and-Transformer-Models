@@ -1,0 +1,101 @@
+text,label
+USPS: Your package is on hold at our sorting facility due to a missing house number. Please update your delivery info here: http://usps-update-address-req.com/track,1
+FedEx: Delivery attempt failed. You have an unpaid customs fee of $2.99. Pay now to release your package: https://fedex-customs-clearance.net,1
+UPS Alert: We could not deliver your parcel. Reschedule delivery and update your address at http://ups-tracking-notice.com/reschedule,1
+USPS Notice: Your shipment is suspended. Update your shipping details to avoid return to sender: https://usps-redelivery-portal.info,1
+DHL: Your package is waiting for delivery. Please confirm your address and pay the $1.50 shipping fee: http://dhl-express-fees.com,1
+U.S.P.S - Action Required: Your package tracking #849302 is locked. Verify your address: http://usps-verify-location.net,1
+Amazon: Your order #994-293 could not be shipped. Please update your payment method: https://amazon-billing-update.com,1
+FedEx Tracking: Package #9483 pending. Action required regarding delivery address. Click here: http://fedex-alert-track.xyz,1
+USPS Urgent: Package 1Z9992 is at the post office. Claim it before it is destroyed: http://usps-claim-parcel.com,1
+UPS: Final notice for your package. Schedule your delivery time here: http://ups-logistics-delivery.net,1
+Post Office: Your package has a damaged label. Please print a new one and verify your address: http://usps-damaged-label.com,1
+FedEx: Important update regarding your scheduled delivery. View details and authorize release: https://fedex-auth-release.info,1
+DHL Express: Import duty outstanding. Pay 3.45 EUR to receive your delivery tomorrow: http://dhl-import-duty.com,1
+USPS: Address error detected. We need your confirmation to proceed with delivery: http://usps-address-error.net,1
+Amazon Logistics: We tried to deliver your package but no one was home. Reschedule: https://amazon-reschedule-delivery.com,1
+"CHASE BANK ALERT: Did you attempt a Zelle transfer of $450.00? If NO, your account may be compromised. Secure your account immediately at http://chase-security-auth.net",1
+Wells Fargo: Unusual activity detected on your debit card. Your account is temporarily locked. Verify identity: https://wellsfargo-unblock.com,1
+CashApp: You have received a pending payment of $750.00. Click here to claim your funds: http://cashapp-claim-funds.info,1
+Bank of America: Important security notice. We blocked a login from a new device. Review activity: https://bofa-review-login.com,1
+"PayPal: Your account has been permanently limited. To restore full access, please upload your ID at http://paypal-resolution-center.net",1
+Venmo: Your transfer of $250 to 'John' is pending. Cancel this transaction here: http://venmo-cancel-transfer.com,1
+"Citibank Alert: Your credit card was charged $899.00 at BestBuy. If this was not you, visit https://citi-fraud-alert.com",1
+Zelle Alert: Your Zelle account has been suspended due to suspicious activity. Verify your details: http://zelle-verify-user.net,1
+Capital One: Your account requires additional verification. Please log in to avoid restriction: https://capitalone-auth-update.com,1
+CashApp Support: Your account will be closed in 24 hours due to terms violation. Appeal here: http://cashapp-appeal-ban.com,1
+"Chase: Your monthly statement is ready, but your account requires a security update. Link: http://chase-secure-update.com",1
+"Discover Card: Did you authorize $1,200 at Target? Reply Y or N, or visit https://discover-fraud-check.com",1
+PayPal Alert: Someone logged into your account from an unrecognized device. Secure it now: http://paypal-secure-login.net,1
+Bank of America: Your online banking access is locked. Unlock it by verifying your SSN here: https://bofa-unlock-access.info,1
+"Wells Fargo Alert: A wire transfer of $5,000 has been initiated. Cancel within 1 hour: http://wellsfargo-cancel-wire.com",1
+"Netflix: Your payment for the next billing cycle was declined. To avoid service interruption, please update your billing details: http://netflix-billing-portal.com",1
+Apple ID: Your Apple account has been locked for security reasons. Unlock it here: https://apple-id-recovery-portal.com,1
+Spotify: Your Premium subscription could not be renewed. Update your card to keep your music: http://spotify-billing-update.net,1
+Amazon Prime: Your membership has expired! Renew now for a 50% discount: https://prime-renewal-promo.com,1
+Hulu: We are having trouble with your current billing information. Update now: http://hulu-payment-error.info,1
+Disney+: Your account has been temporarily suspended. Please update your payment method: https://disneyplus-update-card.com,1
+Apple Support: Your iCloud storage is full. Upgrade now to avoid losing your photos and contacts: http://icloud-storage-upgrade.net,1
+"Netflix Alert: A new device has logged into your account. If this wasn't you, change your password: https://netflix-device-alert.com",1
+Spotify Premium: Your payment failed. Please update your billing details within 24 hours: http://spotify-payment-failed.info,1
+Amazon Prime: Final warning. Your account will be deleted due to unpaid membership fees. Pay here: https://amazon-prime-warning.com,1
+MetaMask: Your wallet requires KYC verification to comply with new regulations. Verify now or lose access: http://metamask-kyc-verify.com,1
+"Coinbase Alert: A withdrawal of 0.5 BTC has been requested. If you did not make this request, cancel it: https://coinbase-cancel-tx.net",1
+TrustWallet: Your wallet is out of date and vulnerable. Update your seed phrase to secure your funds: http://trustwallet-secure-update.com,1
+Binance: You have been selected for a 1 ETH giveaway! Claim your reward by connecting your wallet: https://binance-airdrop-claim.info,1
+OpenSea: Your NFT offer has been accepted! Confirm the transaction to receive your funds: http://opensea-confirm-offer.com,1
+MetaMask Support: Suspicious activity detected. Click the link to re-authenticate your wallet: https://metamask-auth-support.net,1
+Coinbase: Your account has been restricted. Complete identity verification to withdraw funds: http://coinbase-verify-id.info,1
+Phantom Wallet: Security upgrade required. Import your recovery phrase to the new secure network: https://phantom-upgrade-security.com,1
+Ledger Live: Critical firmware update available. Download now to prevent loss of assets: http://ledger-firmware-update.net,1
+Crypto.com: Your withdrawal limit has been reached. Upgrade your account status here: https://cryptocom-upgrade-limit.info,1
+"Subject: Quick Request. Are you at your desk? I am stuck in a client meeting right now and need a quick favor. I need you to purchase five $100 Apple gift cards for a vendor presentation. Please email me the codes, I will reimburse you this afternoon.",1
+"Subject: URGENT: Wire Transfer Needed. Please process a wire transfer of $14,500 to our new vendor ASAP. I am unavailable by phone. See attached instructions.",1
+Subject: Confidential Request. I need you to handle a discrete financial task for me immediately. Please reply as soon as you receive this.,1
+"Subject: Payroll Update. Hi HR, I have recently changed my bank account. Please update my direct deposit information for the next payroll cycle to the attached routing number.",1
+Subject: Are you available? I need you to buy some Amazon Gift cards for an employee reward program today. I will expense it later.,1
+Subject: URGENT TASK. Please run to the store and get $500 in Google Play cards for a client. Scratch the back and send me pictures of the codes immediately.,1
+Subject: Vendor Payment Overdue. We missed the payment for Invoice #992. Please expedite this wire transfer to avoid late fees. Details below.,1
+Subject: Request from the CEO. I need your personal cell phone number for a quick urgent task. Please reply with your number.,1
+"Subject: Urgent: Invoice approval needed. I'm traveling and can't access the portal. Please approve the attached invoice for $8,200 immediately.",1
+Subject: W-2 Information Request. Please forward the W-2 forms for all active employees to this email address for an urgent audit review.,1
+"Subject: Invoice #88392 - GeekSquad Annual Renewal. Dear Customer, your subscription has been successfully renewed for $399.99. This amount will be charged to your card within 24 hours. If you did not authorize this, please call our fraud department immediately at 1-800-555-0199.",1
+Subject: Receipt for your Norton 360 Auto-Renewal. $249.99 has been deducted from your checking account. Call 1-888-555-0122 to cancel this charge.,1
+"Subject: McAfee Total Protection Invoice. Your PC is protected! Your total is $199.50. To dispute this charge, contact support at 1-800-555-0188.",1
+"Subject: PayPal Receipt: You sent $450.00 USD to Coinbase Crypto Exchange. If you did not make this payment, click here to cancel: http://paypal-dispute-transaction.com",1
+Subject: Microsoft Defender Renewal. Your subscription renewed for $399.00. Call +1-800-555-0177 immediately if you wish to claim a refund.,1
+"Subject: Order Confirmed: iPhone 15 Pro Max 1TB. Total: $1,599.00. Shipping to: Delaware. If this is an error, contact our fraud team at 1-888-555-0144.",1
+Subject: Your Norton LifeLock Subscription has been renewed! $349.99 charged to your card. Call us at 1-800-555-0155 to cancel.,1
+Subject: GeekSquad PC Support. Thank you for your business. Invoice #4482 for $499.00 is attached. Call to cancel.,1
+Subject: PayPal Alert: Your payment of $899.99 to BestBuy is pending. Dispute this transaction here: https://paypal-dispute-charge.net,1
+"Subject: McAfee Anti-Virus Billing. $299.99 auto-debited. If you wish to cancel, please call our refund hotline: 1-888-555-0133.",1
+Subject: URGENT: Action Required for Your Account. We have detected unusual login activity from a new device in Russia. Your account will be locked in 12 hours for your protection. Click here to verify your identity and prevent suspension.,1
+Google Alert: Someone has your password. We intercepted a login attempt in Moscow. Secure your account now: http://google-security-alert.com,1
+Microsoft 365: Your password expires in 2 hours. Please keep your current password by verifying here: https://microsoft-password-verify.net,1
+"IRS Notice: You are eligible for a tax refund of $1,450.00. Click here to submit your direct deposit details: http://irs-refund-claim.com",1
+Medicare: Your new Medicare card is ready to be shipped. Please confirm your SSN and address here: https://medicare-card-update.info,1
+Security Alert: Your email account has exceeded its storage limit. Upgrade for free or your emails will be deleted: http://webmail-storage-upgrade.com,1
+IT Helpdesk: Mandatory security update for all employees. Please validate your corporate credentials here: https://it-corp-validate.net,1
+Gov Alert: You have an unpaid traffic toll of $12.50. Pay now to avoid a $50.00 penalty fee: http://sunpass-toll-fees.com,1
+Microsoft Teams: You have 3 unread urgent messages from HR. Log in to view them: https://teams-unread-messages.info,1
+Zoom: Your meeting recording is ready. Click here to download the file and view the transcript: http://zoom-meeting-recording.com,1
+USPS Alert: Package 99482 could not be delivered. Missing street name. Update: http://usps-update-street.com,1
+CHASE BANK: Zelle transfer of $950 initiated. Reply N to cancel or visit http://chase-zelle-cancel.com,1
+Netflix: Payment failed! Update your card immediately: http://netflix-update-card-now.com,1
+MetaMask: Urgent KYC update required. http://metamask-urgent-kyc.com,1
+Subject: Are you there? Need you to buy $200 in Apple gift cards for a client. Urgent.,1
+Subject: Invoice #10293 - Norton Auto-Renewal. $199 charged. Call 1-800-555-0999 to refund.,1
+Google Security: Login attempt blocked. Secure account: http://google-secure-now.net,1
+Amazon: Order #112-443 pending payment. Update card: http://amazon-payment-update.com,1
+PayPal: Account restricted. Upload ID: http://paypal-upload-id.net,1
+TrustWallet: Secure your assets now. http://trustwallet-secure-assets.com,1
+FedEx: Missed delivery. Reschedule: http://fedex-reschedule-now.com,1
+CashApp: $500 received! Claim: http://cashapp-claim-now.info,1
+Spotify: Subscription paused. Update billing: http://spotify-billing-paused.com,1
+Coinbase: Unauthorized login detected. http://coinbase-unauthorized-login.com,1
+Subject: Urgent W-2 Request for Audit. Please send ASAP.,1
+Subject: McAfee Invoice #443. $299 charged. Call 1-888-555-0100.,1
+Microsoft: Password expires in 1 hour. http://microsoft-password-update.com,1
+IRS: Claim your $900 refund now. http://irs-claim-refund-now.com,1
+UPS: Customs fee required. http://ups-customs-fee-pay.com,1
+Bank of America: Debit card locked. http://bofa-unlock-debit.com,1
